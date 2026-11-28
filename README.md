@@ -1,14 +1,7 @@
-# KisakCOD
-
-## About the project
-An open source fully-buildable reimplementation of Call of Duty 4
-
-Aimed towards mod developers and COD4 enthusiasts.
-
 ![licimg](./GPLv3_Logo.png)
 
 ### Development Blog
-Learn about the Development of KisakCOD here: [https://lwss.github.io/Duty-Of-Kisak/](https://lwss.github.io/Duty-Of-Kisak/)
+Learn about the Development here: [https://lwss.github.io/Duty-Of-Kisak/](https://lwss.github.io/Duty-Of-Kisak/)
 
 ## Current Requirements
 - Windows OS
@@ -22,7 +15,7 @@ Learn about the Development of KisakCOD here: [https://lwss.github.io/Duty-Of-Ki
 1) Install the above requirements and Clone repo
 2) Open a terminal and run `generate-project.bat`
 3) Open .sln projects that are generated in `build-sp`, `build-mp`, and `build-dedi` respectively. 
-4) Copy COD4 Game files to `bin/(BUILD_TYPE)/*` (Don't try to cherry-pick them, small files like localization.txt are needed)
+4) Copy Game files to `bin/(BUILD_TYPE)/*` (Don't try to cherry-pick them, small files like localization.txt are needed)
 5) Copy `deps/binklib/binkw32.dll` as well ^^
 6) Copy all files in `deps/msslib/dlls/*` ^^ 
 7) Copy `deps/steamsdk/steam_api.dll`  ^^
@@ -35,7 +28,7 @@ However, there is a non-zero chance of some type of binary exploitation when pla
 ```
 
 ## Known Issues
-(Use the **[issues](https://github.com/SwagSoftware/KisakCOD/issues)** section)
+(Use the **[issues](https://github.com/SwagSoftware/KisakC4/issues)** section)
 
 ## Troubleshooting
 - ***Can't Connect to Dedicated Server*** :
@@ -48,13 +41,13 @@ However, there is a non-zero chance of some type of binary exploitation when pla
   - Yes you can, but you're still responsible for whatever you commit. In general, you should have the AI be assisting you, and not carrying you. We have started using AI to help de-bug, and it's been extremely helpful.
 
 ## Credits and Special Thanks
-- ***All Original COD4 Developers (for creating one of the best games of all time)***
+- ***All Original Developers (for creating one of the best games of all time)***
 - https://github.com/PJayB/jk3src (Jedi Academy fork with .sln)
-- https://github.com/voron00/CoD2rev_Server - Useful yacc code for the gsc scripting here
+- https://github.com/voron00/ - Useful yacc code for the gsc scripting here
 - https://github.com/shiversoftdev/BO3Enhanced - Viewed as reference code for some of the Steam API Auth
 - [RAD Game Tools](https://www.radgametools.com/) for their Bink and Miles Sound System libraries.
-- [ODE Physics](https://www.ode.org/) COD4 uses a modified version of this physics engine.
+- [ODE Physics](https://www.ode.org/) this game uses a modified version of this physics engine.
 
 
 ## Discord
-[Join the KisakCOD Discord](https://discord.gg/9uqntRWMA3)
+[Join the Discord](https://discord.gg/9uqntRWMA3)
