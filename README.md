@@ -1,5 +1,19 @@
 ![licimg](./GPLv3_Logo.png)
 
+```
+Why was the repo Renamed?
+
+On Nov 13th, we received a DMCA takedown on GitHub from Microsoft/Activision - in reality this was from an automated bot service called tracer.ai.
+
+We felt the DMCA was wrong, but didn't want to file an official counter-notice, seeing as that would technically be a declaration of lawfare.
+
+Instead, I wrote to someone at MS who I thought would be a good point-of-contact. No response.
+After a couple days, I wrote to the official legalaffairs@activision email briefly explaining the situation. A week passed, no response.
+I sent another followup email to legalaffairs explaining that I would be re-uploading the repo at the end of the week unless they gave a response, even just a "standby". No response.
+
+I am now reuploading the repo without any obvious mention of the IP. I don't see any evidence of a real entity pursuing takedown of the project, and am going to chalk it up to a rogue bot with DMCA powers.
+```
+
 ### Development Blog
 Learn about the Development here: [https://lwss.github.io/Duty-Of-Kisak/](https://lwss.github.io/Duty-Of-Kisak/)
 
@@ -8,7 +22,7 @@ Learn about the Development here: [https://lwss.github.io/Duty-Of-Kisak/](https:
 - Visual Studio 2022
 - CMake >= 3.16
 - [DirectX SDK 2010](https://www.microsoft.com/en-us/download/details.aspx?id=6812)
-- Steam with a copy of [Call of Duty 4](https://store.steampowered.com/app/7940/Call_of_Duty_4_Modern_Warfare_2007/)
+- Steam
 
 
 ## How to build
